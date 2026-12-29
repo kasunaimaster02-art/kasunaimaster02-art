@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Kasun (කසුන්)
 
-<!--
-**kasunaimaster02-art/kasunaimaster02-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇱🇰 Creator from Sri Lanka making **AI videos**, **Sinhala tech content**, and **free web tools** anyone can use.
 
-Here are some ideas to get you started:
+## 🚀 Featured project
+### 📄 [CV Maker — සිංහල CV සාදන්න](https://kasunaimaster02-art.github.io/cv-builder/)
+A free CV builder that runs entirely in your browser (GitHub Pages, no server):
+- 🎨 152 templates — Local, Countries, Professions, Visa & Migration, Education, Canva-style
+- ✍️ Sinhala typing (Singlish + on-screen keyboard) and Sinhala/English headings
+- 📸 Photo crop/move/zoom, signature upload + draw pad
+- 🖨️ Exact A4 PDF / Print / Word download
+- 📱 Installable web app (PWA) — works offline, phone & desktop UI
+- 🔒 Your data never leaves your browser
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎬 What I create
+- AI short films and ultra-realistic character videos
+- Chemistry and science Reels in Sinhala
+- Tech explainers and ready-to-post Sinhala content
+
+## 🛠️ Tools I use
+`AI Video` · `HTML/CSS/JavaScript` · `GitHub Pages` · `Sinhala Unicode`
+
+---
+⭐ Star the CV Maker repo if it helped you make your CV!
