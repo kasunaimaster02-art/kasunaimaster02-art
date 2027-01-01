@@ -21,6 +21,18 @@ A free school book label & name tag studio for Sri Lankan students, parents, tea
 - 🖨️ Exact A4 print studio — 6/8/10/12/15 labels per sheet, custom mm grid, cut marks
 - ⬇️ 300 DPI PNG and print-ready A4 PDF export, saved presets with JSON backup
 
+### 🎨 [Creative Tools — Shape Tags, Barcode Tags, Banners & Plates](https://kasunaimaster02-art.github.io/Creative-Tools/)
+
+A free print-design studio for Sri Lankan students, schools, shops and print shops — runs entirely in your browser, no sign-up:
+
+- 🏷️ **Shape Name Tags** — 15 shapes, auto-built student/institution details, mixed shapes on one sheet
+- ▦ **Barcode & Price Tags** — CODE128 / EAN-13 / CODE39, item lists with prices and quantities, exact print quantity
+- 🪧 **Banners & Number Plates** — house/room/shop/tuition signs and vehicle number plates
+- ✍️ Sinhala Unicode (Helakuru) typing stays exact, with FM / 4U font support
+- 📐 Custom sizes in mm / cm / inch, A4–A3–A5–Legal–Letter–B5 paper, frames and per-line colours
+- 🖨️ Print / PDF / Word / JPG export, named drafts with JSON backup, installable web app
+- 🔒 Your data never leaves your browser
+
 ### 🛠️ More tools I've built
 - 📄 **Sinhala PDF tools** — working with Sinhala documents and PDFs
 - 🌐 More free browser tools for Sri Lankan users — explore my repositories below
